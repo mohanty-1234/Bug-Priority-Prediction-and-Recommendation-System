@@ -1,0 +1,2 @@
+# Bug-Priority-Prediction-and-Recommendation-System
+Developed a Machine Learning model to classify software bugs into priority levels(e.g., critical, major, minor, Trivial, Blocker) and provide best AI recommended solutions for mitigate the bugs according to their priority. Improved model efficiency by feature selection and tuning techniques. Technologies used: Python, Scikit-learn, Pandas &amp; so on.
